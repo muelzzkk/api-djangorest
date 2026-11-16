@@ -41,28 +41,26 @@ ALLOWED_HOSTS = [
     'testserver',
 ]
 
-
-
-
-
-
-INSTALLED_APPS = [
-
+DJANGO_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
     'django.contrib.sessions',
     'django.contrib.messages',
-    'django.contrib.staticfiles',
+    'django.contrib.staticfiles',]
 
+MY_APPS = ['health']
+
+THIRD_PARTY_APPS = [
     'rest_framework',
     'django_filters',
-
     'drf_spectacular',
-    'health',
+    ]
 
 
-]
+INSTALLED_APPS = DJANGO_APPS + MY_APPS + THIRD_PARTY_APPS
+
+
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
